@@ -225,6 +225,7 @@
       <div class="eyebrow"><span class="dot"></span> SAFETY-CRITICAL AI · FORMALLY VERIFIED</div>
       <h1>License the <span class="grad">proof layer</span><br/>for your AI.</h1>
       <p class="sub">Or4cl3 gives teams shipping capable, self-modifying AI a formally verified alignment and stability layer — ethics proven in Lean&nbsp;4, not bolted on. <strong style="color:var(--txt)">Provable, not promised.</strong></p>
+      <p class="sub" style="margin-top:12px">In plain terms: a machine-checked stability proof for your system, the audit trail to show a regulator, and the founder working with your team to integrate it.</p>
       <div class="hero-cta">
         <a class="btn btn-primary btn-lg" href="mailto:dgroves003@gmail.com?subject=Or4cl3%20licensing%20access&body=Tell%20us%20about%20your%20team%20and%20what%20you're%20building%3A">Request licensing access</a>
         <a class="btn btn-ghost btn-lg" href="mailto:dgroves003@gmail.com?subject=Or4cl3%20technical%20briefing&body=Tell%20us%20about%20your%20use%20case%20and%20availability%3A">Book a technical briefing</a>
@@ -248,15 +249,16 @@
         <p>You don't integrate a promise. You integrate a proof.</p>
       </div>
       <div class="claim-code" aria-hidden="true">
-        <span class="ln c">-- Σ-PAS Convergence (Lean 4, mechanized)</span>
-        <span class="ln"><span class="k">theorem</span> sigma_pas_convergence :</span>
-        <span class="ln">&nbsp;&nbsp;∀ (s : System), Ethical s ∧ ISS_stable s →</span>
-        <span class="ln">&nbsp;&nbsp;&nbsp;&nbsp;Converges (Σ_matrix s) AlignedManifold :=</span>
-        <span class="ln">&nbsp;&nbsp;<span class="c">by</span> exact contraction_mapping_proof s</span>
+        <span class="ln c">-- Deterministic convergence (Lean 4, SigmaPAS.lean)</span>
+        <span class="ln"><span class="k">lemma</span> lyapunov_descent :</span>
+        <span class="ln">&nbsp;&nbsp;lyapunov (update s a t) ≤</span>
+        <span class="ln">&nbsp;&nbsp;&nbsp;&nbsp;lyapunov s * (1 - lam t * κ)^2</span>
+        <span class="ln"><span class="k">theorem</span> convergence_to_optimum :</span>
+        <span class="ln">&nbsp;&nbsp;Tendsto (fun t =&gt; lyapunov (S t)) atTop (𝓝 0)</span>
         <span class="ln">&nbsp;</span>
         <span class="ln c">-- status</span>
         <span class="ln"><span class="ok">✓ proof checked</span> · 0 errors · 0 sorry</span>
-        <span class="ln"><span class="ok">✓ Lyapunov stability certified</span></span>
+        <span class="ln"><span class="ok">✓ V_t = V_0 ∏ (1 - λ_i κ)^2</span></span>
       </div>
     </div>
   </section>
@@ -390,6 +392,19 @@
   </section>
 
   <!-- FINAL CTA -->
+  <!-- HOW IT STARTS -->
+  <section id="start">
+    <div class="wrap">
+      <div class="sec-label">How a first engagement works</div>
+      <h2 class="sec-title">Briefing, then a paid pilot, then a license</h2>
+      <p class="sec-intro">No open-ended free work, and no price guessed in advance. The pilot is scoped on your system, and its fee is fixed in writing after the briefing.</p>
+      <p><strong>Step 1 — Technical briefing (free, 30 minutes):</strong> one of your use-cases, on a call with the founder. You leave with one decision: does a pilot on that use-case make sense, or not.</p>
+      <p><strong>Step 2 — Paid pilot on your system (one use-case):</strong> Σ-PAS verification measured on your system, with a hash-chained AEGIS-Ω audit trail you can show a reviewer. Fixed fee, quoted in writing after the briefing.</p>
+      <p><strong>Step 3 — License (by agreement):</strong> commercial rights to SECA, integration support, and ongoing verification.</p>
+      <p class="fineprint">The reference implementation and the verification gates are already public under MIT — a license is not for downloading code you can already get. It is for commercial use of SECA, a pilot measured on your system, and integration.</p>
+    </div>
+  </section>
+
   <section class="final" id="access">
     <div class="wrap">
       <h2>Integrate a proof, not a promise.</h2>

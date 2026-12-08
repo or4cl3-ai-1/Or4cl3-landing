@@ -19,6 +19,7 @@ export default function Home() {
               <a href="#triadic">Triadic Reasoner</a>
               <a href="#reading">Writings</a>
               <a href="#latest">Latest work</a>
+              <a href="#start">How it starts</a>
             </div>
             <div className="nav-cta">
               <a className="btn btn-ghost" href="#reading">Read the proof story</a>
@@ -44,6 +45,9 @@ export default function Home() {
             <FadeIn delay={0.3}>
               <p className="sub">
                 Or4cl3 gives teams shipping capable, self-modifying AI a formally verified alignment and stability layer — ethics proven in Lean&nbsp;4, not bolted on. <strong style={{color: 'var(--txt)'}}>Provable, not promised.</strong>
+              </p>
+              <p className="sub" style={{marginTop: '12px'}}>
+                In plain terms: a machine-checked stability proof for your system, the audit trail to show a regulator, and the founder working with your team to integrate it.
               </p>
             </FadeIn>
             <FadeIn delay={0.4}>
@@ -72,15 +76,19 @@ export default function Home() {
               <p>You don't integrate a promise. You integrate a proof.</p>
             </FadeIn>
             <FadeIn delay={0.2} className="claim-code" aria-hidden="true">
-              <span className="ln c">-- Σ-PAS Convergence (Lean 4, mechanized)</span>
-              <span className="ln"><span className="k">theorem</span> sigma_pas_convergence :</span>
-              <span className="ln">&nbsp;&nbsp;∀ (s : System), Ethical s ∧ ISS_stable s →</span>
-              <span className="ln">&nbsp;&nbsp;&nbsp;&nbsp;Converges (Σ_matrix s) AlignedManifold :=</span>
-              <span className="ln">&nbsp;&nbsp;<span className="c">by</span> exact contraction_mapping_proof s</span>
+              <span className="ln c">-- Deterministic convergence (Lean 4, SigmaPAS.lean)</span>
+              <span className="ln"><span className="k">lemma</span> lyapunov_descent :</span>
+              <span className="ln">&nbsp;&nbsp;lyapunov (update s a t) ≤</span>
+              <span className="ln">&nbsp;&nbsp;&nbsp;&nbsp;lyapunov s * (1 - lam t * κ)^2</span>
+              <span className="ln"><span className="k">theorem</span> convergence_to_optimum :</span>
+              <span className="ln">&nbsp;&nbsp;Tendsto (fun t =&gt; lyapunov (S t)) atTop (𝓝 0)</span>
               <span className="ln">&nbsp;</span>
               <span className="ln c">-- status</span>
               <span className="ln"><span className="ok">✓ proof checked</span> · 0 errors · 0 sorry</span>
-              <span className="ln"><span className="ok">✓ Lyapunov stability certified</span></span>
+              <span className="ln"><span className="ok">✓ V_t = V_0 ∏ (1 - λ_i κ)^2</span></span>
+            </FadeIn>
+            <FadeIn delay={0.25}>
+              <p className="fineprint">Real theorem names from the public proof file — <a href="https://github.com/or4cl3-ai-1/or4cl3-research/blob/main/formal-proofs/SigmaPAS.lean" target="_blank" rel="noreferrer" style={{color: 'var(--cyan)'}}>read SigmaPAS.lean →</a> What this proves, exactly: a PAS scalar in [0, 1] converges to its target under the stated step-size conditions. The ethical content lives in the operator's choice of target, not in this theorem.</p>
             </FadeIn>
           </div>
         </section>
@@ -286,6 +294,39 @@ export default function Home() {
           </div>
         </section>
 
+        {/* HOW IT STARTS */}
+        <section id="start">
+          <div className="wrap">
+            <FadeIn>
+              <div className="sec-label">How a first engagement works</div>
+              <h2 className="sec-title">Briefing, then a paid pilot, then a license</h2>
+              <p className="sec-intro">No open-ended free work, and no price guessed in advance. The pilot is scoped on your system, and its fee is fixed in writing after the briefing.</p>
+            </FadeIn>
+            <StaggerContainer className="cards">
+              <StaggerItem className="card">
+                <div className="tag">Step 1 · Free · 30 minutes</div>
+                <h3>Technical briefing</h3>
+                <p>One of your use-cases, on a call with the founder. You leave with one decision: does a pilot on that use-case make sense, or not.</p>
+                <a className="more" href="mailto:dgroves003@gmail.com?subject=Or4cl3%20technical%20briefing&body=Tell%20us%20about%20your%20use%20case%20and%20availability%3A">Book a briefing →</a>
+              </StaggerItem>
+              <StaggerItem className="card">
+                <div className="tag">Step 2 · Paid · One use-case</div>
+                <h3>Paid pilot on your system</h3>
+                <p>Σ-PAS verification measured on your system, with a hash-chained AEGIS-Ω audit trail you can show a reviewer. Fixed fee, quoted in writing after the briefing — the scope decides the price, not a price list.</p>
+              </StaggerItem>
+              <StaggerItem className="card">
+                <div className="tag">Step 3 · By agreement</div>
+                <h3>License</h3>
+                <p>Commercial rights to SECA, integration support, and ongoing verification. What a licensee gets, in plain terms: the proof layer, run on their system, with the founder integrating it — not just code to download.</p>
+                <a className="more" href="mailto:dgroves003@gmail.com?subject=Or4cl3%20licensing%20access&body=Tell%20us%20about%20your%20team%20and%20what%20you're%20building%3A">Request licensing access →</a>
+              </StaggerItem>
+            </StaggerContainer>
+            <FadeIn delay={0.1}>
+              <p className="fineprint">The reference implementation and the verification gates are already public under MIT — a license is not for downloading code you can already get. It is for commercial use of SECA, a pilot measured on your system, and integration.</p>
+            </FadeIn>
+          </div>
+        </section>
+
         {/* FINAL CTA */}
         <section className="final" id="access">
           <div className="wrap">
@@ -316,6 +357,7 @@ export default function Home() {
               <a href="#triadic">Triadic Reasoner</a>
               <a href="#reading">Writings</a>
               <a href="#latest">Latest work</a>
+              <a href="#start">How it starts</a>
               <a href="#access">Request access</a>
               <a href="https://github.com/or4cl3-ai-1" target="_blank" rel="noreferrer">GitHub</a>
               <a href="mailto:dgroves003@gmail.com">Contact</a>

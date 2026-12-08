@@ -45,18 +45,22 @@ The frontend is a faithful, production-grade port of the original HTML/CSS desig
 | **ASTRÆA** | Byzantine Fault Tolerant Consensus Projection for multi-agent mesh environments |
 | **NO3SYS** | Non-Obvious Epistemic Systems — rejected reasoning paths are stored and made reusable |
 
-The Σ-PAS Convergence Theorem, mechanized in Lean 4, is the mathematical backbone of the stack:
+The deterministic convergence of the Phase Alignment Score, mechanized in Lean 4 in public `SigmaPAS.lean`, is the mathematical backbone of the stack:
 
 ```lean
--- Σ-PAS Convergence (Lean 4, mechanized)
-theorem sigma_pas_convergence :
-  ∀ (s : System), Ethical s ∧ ISS_stable s →
-    Converges (Σ_matrix s) AlignedManifold :=
-  by exact contraction_mapping_proof s
+-- Deterministic convergence (Lean 4, SigmaPAS.lean)
+lemma lyapunov_descent :
+  lyapunov (update s a t) ≤
+    lyapunov s * (1 - lam t * κ)^2
+
+theorem convergence_to_optimum :
+  Tendsto (fun t => lyapunov (S t)) atTop (𝓝 0)
 
 -- ✓ proof checked · 0 errors · 0 sorry
--- ✓ Lyapunov stability certified
+-- ✓ V_t = V_0 ∏ (1 - λ_i κ)^2
 ```
+
+Scope, stated plainly: this proves a PAS scalar in [0, 1] converges to its target under the stated step-size conditions. The ethical content lives in the operator's choice of target, not in this theorem.
 
 ---
 
@@ -169,21 +173,22 @@ Two always-present fixed-position layers sit behind all page content:
 
 ## Page Sections
 
-The landing page (`src/pages/home.tsx`) renders 10 sections in sequence:
+The landing page (`src/pages/home.tsx`) renders 11 sections in sequence:
 
 | # | Section | ID | Description |
 |---|---------|-----|-------------|
 | 1 | **Sticky Nav** | — | Brand logo + name, anchor links, ghost + primary CTAs |
 | 2 | **Hero** | `#top` | Glowing logo emblem with spinning ring, eyebrow badge, gradient headline, value proposition, dual CTAs, tech trust row |
-| 3 | **Proof / Problem Claim** | `#proof` | Two-column: problem statement prose + live Lean 4 proof block with syntax-coloured spans |
+| 3 | **Proof / Problem Claim** | `#proof` | Two-column: problem statement prose + Lean 4 proof block using the real theorem names from public `SigmaPAS.lean` (`lyapunov_descent`, `convergence_to_optimum`, V_t closed form), with a visible source link and a scope note stating what the theorem does and does not prove |
 | 4 | **Audience Cards** | `#who` | Three cards — Safety-critical builders, Labs & platform teams, Auditors & regulators |
 | 5 | **IP Architecture Grid** | `#ip` | Five-tile responsive grid: SECA v4.0 (featured), Σ-Matrix (featured), Triadic Reasoner, ASTRÆA, NO3SYS |
 | 6 | **Triadic Reasoner Hub** | `#triadic` | Two-column: numbered Z3/Ensemble/MRCL layer stack + aside with pills and demo CTA |
 | 7 | **Writings** | `#reading` | Two reading cards — Manifesto (*Outside the Gates of Orthodoxy*) + Whitepaper (*Synthetic Epinoetics*) — both unpublished manuscripts labelled as such, with “Request access →” CTAs and links to the already-public Σ-SEPA / Σ-PAS documents |
 | 8 | **Latest work** | `#latest` | Six repository cards — vertical slice v0.3.1 (32/32 tests, 17/17 adversarial), Σ-PAS Lean 4 proofs, verification gates, research archive, PulseAudit, LaunchKit — each labelled with its real status |
-| 9 | **Authenticity Note** | — | Bordered panel with ⌿ symbol — explicit disclosure of what Or4cl3 does and does not claim |
-| 10 | **Final CTA** | `#access` | Centred section — two `mailto:` CTAs (licensing access + technical briefing) |
-| 11 | **Footer** | — | Brand, site nav links, GitHub profile link, copyright |
+| 9 | **How it starts** | `#start` | Three-step first engagement: free 30-min technical briefing → paid pilot on one use-case (fixed fee quoted in writing after the briefing, no published price) → license; fineprint states the MIT reference implementation is already public and a license is for commercial SECA use, the pilot, and integration |
+| 10 | **Authenticity Note** | — | Bordered panel with ⌿ symbol — explicit disclosure of what Or4cl3 does and does not claim |
+| 11 | **Final CTA** | `#access` | Centred section — two `mailto:` CTAs (licensing access + technical briefing) |
+| 12 | **Footer** | — | Brand, site nav links, GitHub profile link, copyright |
 
 ---
 
