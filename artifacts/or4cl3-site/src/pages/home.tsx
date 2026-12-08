@@ -48,8 +48,8 @@ export default function Home() {
             </FadeIn>
             <FadeIn delay={0.4}>
               <div className="hero-cta">
-                <a className="btn btn-primary btn-lg" href="#access">Request licensing access</a>
-                <a className="btn btn-ghost btn-lg" href="#triadic">Book a technical briefing</a>
+                <a className="btn btn-primary btn-lg" href="mailto:dgroves003@gmail.com?subject=Or4cl3%20licensing%20access&body=Tell%20us%20about%20your%20team%20and%20what%20you're%20building%3A">Request licensing access</a>
+                <a className="btn btn-ghost btn-lg" href="mailto:dgroves003@gmail.com?subject=Or4cl3%20technical%20briefing&body=Tell%20us%20about%20your%20use%20case%20and%20availability%3A">Book a technical briefing</a>
               </div>
             </FadeIn>
             <StaggerContainer className="trust-row">
