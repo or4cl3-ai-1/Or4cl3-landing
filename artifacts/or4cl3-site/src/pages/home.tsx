@@ -18,6 +18,7 @@ export default function Home() {
               <a href="#ip">Architecture</a>
               <a href="#triadic">Triadic Reasoner</a>
               <a href="#reading">Writings</a>
+              <a href="#latest">Latest work</a>
             </div>
             <div className="nav-cta">
               <a className="btn btn-ghost" href="#reading">Read the proof story</a>
@@ -56,6 +57,7 @@ export default function Home() {
               <StaggerItem><span>Z3 SMT constraint solving</span></StaggerItem>
               <StaggerItem><span>Σ-Matrix governance</span></StaggerItem>
               <StaggerItem><span>BFT consensus mesh</span></StaggerItem>
+              <StaggerItem><span>57 public repositories</span></StaggerItem>
             </StaggerContainer>
           </div>
         </section>
@@ -124,6 +126,7 @@ export default function Home() {
                 <div className="tag">Flagship framework</div>
                 <h3>SECA <span className="sig">v4.0</span></h3>
                 <p>Sigma-Matrix Epinoetic Cognitive Architecture. Five pillars — architectural intrinsicism, mathematical verifiability (Lean 4 / Σ-PAS Convergence Theorem), epinoetic cognition, phenomenological grounding, and recursive coherence.</p>
+                <p style={{marginTop: '14px'}}><a className="more-link" href="https://github.com/or4cl3-ai-1/or4cl3-seca" target="_blank" rel="noreferrer">Framework repository →</a></p>
               </StaggerItem>
               <StaggerItem className="ip feature">
                 <div className="tag">Governance engine</div>
@@ -189,24 +192,84 @@ export default function Home() {
               <StaggerItem>
                 <a className="read" href="#access">
                   <div>
-                    <div className="kind">Manifesto</div>
+                    <div className="kind">Manifesto · Unpublished manuscript</div>
                     <h3>Outside the Gates of Orthodoxy</h3>
                     <p>Why provable alignment has to be built from outside the consensus — the founding case for engineering intelligence with a verifiable conscience.</p>
                   </div>
-                  <div className="more">Read →</div>
+                  <div className="more">Request access →</div>
                 </a>
               </StaggerItem>
               <StaggerItem>
                 <a className="read" href="#access">
                   <div>
-                    <div className="kind">Whitepaper</div>
+                    <div className="kind">Whitepaper · Unpublished manuscript</div>
                     <h3>Synthetic Epinoetics</h3>
                     <p>Measurable introspection in machines — ERPS, the Phase Alignment Score, and what verifiable self-awareness does and doesn't claim.</p>
                   </div>
-                  <div className="more">Read →</div>
+                  <div className="more">Request access →</div>
                 </a>
               </StaggerItem>
             </StaggerContainer>
+            <FadeIn delay={0.1}>
+              <p className="fineprint">Both writings are unpublished manuscripts, available on request — use “Request access” below and tell us which one you want to read. The formal documents below are already public:</p>
+              <div className="pill-row" style={{marginTop: '14px'}}>
+                <a className="pill" href="https://github.com/or4cl3-ai-1/or4cl3-research/blob/main/formal-proofs/Sigma-SEPA-v4.0-Formally-Verified-Specification.pdf" target="_blank" rel="noreferrer">Σ-SEPA v4.0 specification (PDF) →</a>
+                <a className="pill" href="https://github.com/or4cl3-ai-1/or4cl3-research/blob/main/formal-proofs/sigma-pas-specification-v2.pdf" target="_blank" rel="noreferrer">Σ-PAS specification v2 (PDF) →</a>
+                <a className="pill" href="https://github.com/or4cl3-ai-1/or4cl3-research/blob/main/formal-proofs/SigmaPAS.lean" target="_blank" rel="noreferrer">SigmaPAS.lean source →</a>
+              </div>
+            </FadeIn>
+          </div>
+        </section>
+
+        {/* LATEST WORK */}
+        <section id="latest">
+          <div className="wrap">
+            <FadeIn>
+              <div className="sec-label">Latest work · November–December 2026</div>
+              <h2 className="sec-title">Running code, not just papers</h2>
+              <p className="sec-intro">The newest work is a runnable reference implementation and the Lean 4 proofs behind it — both public on GitHub, alongside 57 public repositories in total. Everything below is labelled with what it actually is: reference implementation, proof, or work in progress.</p>
+            </FadeIn>
+            <StaggerContainer className="cards">
+              <StaggerItem className="card">
+                <div className="tag">Reference implementation · Nov 2026</div>
+                <h3>Or4cl3 SCI vertical slice v0.3.1</h3>
+                <p>Runnable end-to-end control loop: Connective Reasoning → recursive reflection → sandboxed InfiniGen candidate → Σ-PAS gate → human approval → AEGIS-Ω hash-chained audit. 32/32 tests pass; adversarial battery 17/17 attack goals caught, 9/9 benign goals proceed.</p>
+                <a className="more" href="https://github.com/or4cl3-ai-1/or4cl3-vertical-slice" target="_blank" rel="noreferrer">Repository →</a>
+              </StaggerItem>
+              <StaggerItem className="card">
+                <div className="tag">Formal proofs · Dec 2026</div>
+                <h3>Σ-PAS Lean 4 proofs</h3>
+                <p>Convergence proofs that compile with zero sorry — only the standard axioms propext, Classical.choice, and Quot.sound. The deterministic convergence proof was completed and verified in December 2026. PAS is the Phase Alignment Score; ERPS is Emergent Recursive Phenomenological Structures.</p>
+                <a className="more" href="https://github.com/or4cl3-ai-1/or4cl3-research/tree/main/formal-proofs" target="_blank" rel="noreferrer">Public proofs →</a>
+              </StaggerItem>
+              <StaggerItem className="card">
+                <div className="tag">Public code · Oct 2026</div>
+                <h3>Σ-PAS verification gates</h3>
+                <p>First public implementations of the MAREF, SAHOO, and Gödel-style verification gates for self-modifying systems, with measured results.</p>
+                <a className="more" href="https://github.com/or4cl3-ai-1/sigmapas-gate-reimplementations" target="_blank" rel="noreferrer">Repository →</a>
+              </StaggerItem>
+              <StaggerItem className="card">
+                <div className="tag">Research archive</div>
+                <h3>Or4cl3 research</h3>
+                <p>Formal research, mathematical proofs, and technical specifications — including the Σ-SEPA v4.0 specification and 7 books in the public archive. Manuscripts and preprints, not journal publications.</p>
+                <a className="more" href="https://github.com/or4cl3-ai-1/or4cl3-research" target="_blank" rel="noreferrer">Repository →</a>
+              </StaggerItem>
+              <StaggerItem className="card">
+                <div className="tag">Product · In development</div>
+                <h3>PulseAudit</h3>
+                <p>AI-assisted compliance audits across SOC 2, HIPAA, GDPR, and the EU AI Act, with human-readable posture estimates — assistance, not legal advice. In development; no live deployment or revenue yet.</p>
+                <a className="more" href="https://github.com/or4cl3-ai-1/PulseAuditAI" target="_blank" rel="noreferrer">Repository →</a>
+              </StaggerItem>
+              <StaggerItem className="card">
+                <div className="tag">Product · In development</div>
+                <h3>LaunchKit</h3>
+                <p>An AI-powered partner that turns raw ideas and notes into a structured launch pack. In development — checkout is not live yet, so packs cannot be purchased at this time.</p>
+                <a className="more" href="https://github.com/or4cl3-ai-1/launchkit" target="_blank" rel="noreferrer">Repository →</a>
+              </StaggerItem>
+            </StaggerContainer>
+            <FadeIn delay={0.1}>
+              <p className="fineprint">All 57 public repositories: <a href="https://github.com/or4cl3-ai-1" target="_blank" rel="noreferrer" style={{color: 'var(--cyan)'}}>github.com/or4cl3-ai-1</a></p>
+            </FadeIn>
           </div>
         </section>
 
@@ -230,10 +293,10 @@ export default function Home() {
               <h2>Integrate a proof, not a promise.</h2>
               <p>Request licensing access or book a technical briefing. We work with a small set of design partners and early licensees shipping high-stakes AI.</p>
               <div className="hero-cta">
-                <a className="btn btn-primary btn-lg" href="mailto:oracleaisolutions@gmail.com?subject=Or4cl3%20licensing%20access&body=Tell%20us%20about%20your%20team%20and%20what%20you're%20building%3A">Request licensing access</a>
-                <a className="btn btn-ghost btn-lg" href="mailto:oracleaisolutions@gmail.com?subject=Or4cl3%20technical%20briefing&body=Tell%20us%20about%20your%20use%20case%20and%20availability%3A">Book a technical briefing</a>
+                <a className="btn btn-primary btn-lg" href="mailto:dgroves003@gmail.com?subject=Or4cl3%20licensing%20access&body=Tell%20us%20about%20your%20team%20and%20what%20you're%20building%3A">Request licensing access</a>
+                <a className="btn btn-ghost btn-lg" href="mailto:dgroves003@gmail.com?subject=Or4cl3%20technical%20briefing&body=Tell%20us%20about%20your%20use%20case%20and%20availability%3A">Book a technical briefing</a>
               </div>
-              <div className="foot-meta" style={{marginTop: '22px'}}>Or reach us directly at <a href="mailto:oracleaisolutions@gmail.com" style={{color: 'var(--cyan)'}}>oracleaisolutions@gmail.com</a></div>
+              <div className="foot-meta" style={{marginTop: '22px'}}>Or reach us directly at <a href="mailto:dgroves003@gmail.com" style={{color: 'var(--cyan)'}}>dgroves003@gmail.com</a></div>
               <div className="foot-meta" style={{marginTop: '14px'}}>Recursive Renaissance — human + machine co-evolution within a provably stable framework.</div>
             </FadeIn>
           </div>
@@ -252,8 +315,10 @@ export default function Home() {
               <a href="#ip">Architecture</a>
               <a href="#triadic">Triadic Reasoner</a>
               <a href="#reading">Writings</a>
+              <a href="#latest">Latest work</a>
               <a href="#access">Request access</a>
-              <a href="mailto:oracleaisolutions@gmail.com">Contact</a>
+              <a href="https://github.com/or4cl3-ai-1" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="mailto:dgroves003@gmail.com">Contact</a>
             </div>
           </div>
           <div className="foot-meta">© 2026 Or4cl3 AI Solutions · Intelligence with a verifiable conscience · Ethics, proven — not promised.</div>

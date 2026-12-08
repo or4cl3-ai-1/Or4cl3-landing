@@ -302,6 +302,14 @@ section { padding: 78px 0; }
 .read .more { font-size: 13.5px; color: var(--cyan); font-family: var(--font-mono); }
 @media(max-width:640px) { .reads { grid-template-columns: 1fr; } }
 
+/* ====== latest work repo cards + reading footnotes ====== */
+.card .tag { font-family: var(--font-mono); font-size: 11px; letter-spacing: .5px; color: var(--cyan); text-transform: uppercase; margin-bottom: 12px; }
+.card .more { display: inline-block; margin-top: 16px; font-size: 13.5px; color: var(--cyan); font-family: var(--font-mono); }
+.more-link { font-size: 13.5px; color: var(--cyan); font-family: var(--font-mono); }
+.fineprint { margin-top: 26px; font-size: 13.5px; color: var(--txt-faint); max-width: 720px; }
+.fineprint .pill-row { margin-top: 14px; }
+a.pill:hover { border-color: var(--violet); color: var(--txt); }
+
 /* ====== authenticity note ====== */
 .honest { border: 1px solid var(--line-2); background: var(--panel); border-radius: 18px; padding: 34px 36px; display: flex; gap: 22px; align-items: flex-start; }
 .honest .mark { font-family: var(--font-mono); font-size: 30px; color: var(--violet); line-height: 1; }

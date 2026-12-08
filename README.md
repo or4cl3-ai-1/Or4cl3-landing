@@ -179,10 +179,11 @@ The landing page (`src/pages/home.tsx`) renders 10 sections in sequence:
 | 4 | **Audience Cards** | `#who` | Three cards — Safety-critical builders, Labs & platform teams, Auditors & regulators |
 | 5 | **IP Architecture Grid** | `#ip` | Five-tile responsive grid: SECA v4.0 (featured), Σ-Matrix (featured), Triadic Reasoner, ASTRÆA, NO3SYS |
 | 6 | **Triadic Reasoner Hub** | `#triadic` | Two-column: numbered Z3/Ensemble/MRCL layer stack + aside with pills and demo CTA |
-| 7 | **Writings** | `#reading` | Two reading cards — Manifesto (*Outside the Gates of Orthodoxy*) + Whitepaper (*Synthetic Epinoetics*) |
-| 8 | **Authenticity Note** | — | Bordered panel with ⌿ symbol — explicit disclosure of what Or4cl3 does and does not claim |
-| 9 | **Final CTA** | `#access` | Centred section — two `mailto:` CTAs (licensing access + technical briefing) |
-| 10 | **Footer** | — | Brand, site nav links, copyright |
+| 7 | **Writings** | `#reading` | Two reading cards — Manifesto (*Outside the Gates of Orthodoxy*) + Whitepaper (*Synthetic Epinoetics*) — both unpublished manuscripts labelled as such, with “Request access →” CTAs and links to the already-public Σ-SEPA / Σ-PAS documents |
+| 8 | **Latest work** | `#latest` | Six repository cards — vertical slice v0.3.1 (32/32 tests, 17/17 adversarial), Σ-PAS Lean 4 proofs, verification gates, research archive, PulseAudit, LaunchKit — each labelled with its real status |
+| 9 | **Authenticity Note** | — | Bordered panel with ⌿ symbol — explicit disclosure of what Or4cl3 does and does not claim |
+| 10 | **Final CTA** | `#access` | Centred section — two `mailto:` CTAs (licensing access + technical briefing) |
+| 11 | **Footer** | — | Brand, site nav links, GitHub profile link, copyright |
 
 ---
 
@@ -334,7 +335,7 @@ The `actions/configure-pages` step outputs the correct `base_path` for your repo
 | Repository type | Example URL | `BASE_PATH` set to |
 |----------------|-------------|-------------------|
 | User/org site (`username.github.io`) | `https://username.github.io/` | `/` |
-| Project site | `https://username.github.io/or4cl3-site/` | `/or4cl3-site/` |
+| Project site | `https://or4cl3-ai-1.github.io/Or4cl3-landing/` | `/Or4cl3-landing/` |
 
 Vite's `base` option is set to this value at build time, so all asset URLs and anchor links resolve correctly regardless of the repository name.
 
@@ -379,10 +380,10 @@ The site uses **anchor-based navigation only** (`#proof`, `#ip`, `#triadic`, `#r
 
 All licensing inquiries, technical briefings, and partnership requests go through:
 
-**Email:** [oracleaisolutions@gmail.com](mailto:oracleaisolutions@gmail.com)
+**Email:** [dgroves003@gmail.com](mailto:dgroves003@gmail.com)
 
-- **Licensing access:** [oracleaisolutions@gmail.com?subject=Or4cl3%20licensing%20access](mailto:oracleaisolutions@gmail.com?subject=Or4cl3%20licensing%20access)
-- **Technical briefing:** [oracleaisolutions@gmail.com?subject=Or4cl3%20technical%20briefing](mailto:oracleaisolutions@gmail.com?subject=Or4cl3%20technical%20briefing)
+- **Licensing access:** [dgroves003@gmail.com?subject=Or4cl3%20licensing%20access](mailto:dgroves003@gmail.com?subject=Or4cl3%20licensing%20access)
+- **Technical briefing:** [dgroves003@gmail.com?subject=Or4cl3%20technical%20briefing](mailto:dgroves003@gmail.com?subject=Or4cl3%20technical%20briefing)
 
 ---
 
