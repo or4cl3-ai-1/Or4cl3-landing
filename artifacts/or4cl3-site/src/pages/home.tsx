@@ -61,7 +61,7 @@ export default function Home() {
               <StaggerItem><span>Z3 SMT constraint solving</span></StaggerItem>
               <StaggerItem><span>Σ-Matrix governance</span></StaggerItem>
               <StaggerItem><span>BFT consensus mesh</span></StaggerItem>
-              <StaggerItem><span>57 public repositories</span></StaggerItem>
+              <StaggerItem><span>63 public repositories</span></StaggerItem>
             </StaggerContainer>
           </div>
         </section>
@@ -235,7 +235,7 @@ export default function Home() {
             <FadeIn>
               <div className="sec-label">Latest work · November–December 2026</div>
               <h2 className="sec-title">Running code, not just papers</h2>
-              <p className="sec-intro">The newest work is a runnable reference implementation and the Lean 4 proofs behind it — both public on GitHub, alongside 57 public repositories in total. Everything below is labelled with what it actually is: reference implementation, proof, or work in progress.</p>
+              <p className="sec-intro">The newest work is a runnable reference implementation and the Lean 4 proofs behind it — both public on GitHub, alongside 63 public repositories in total. Everything below is labelled with what it actually is: reference implementation, proof, or work in progress.</p>
             </FadeIn>
             <StaggerContainer className="cards">
               <StaggerItem className="card">
@@ -276,7 +276,7 @@ export default function Home() {
               </StaggerItem>
             </StaggerContainer>
             <FadeIn delay={0.1}>
-              <p className="fineprint">All 57 public repositories: <a href="https://github.com/or4cl3-ai-1" target="_blank" rel="noreferrer" style={{color: 'var(--cyan)'}}>github.com/or4cl3-ai-1</a></p>
+              <p className="fineprint">All 63 public repositories: <a href="https://github.com/or4cl3-ai-1" target="_blank" rel="noreferrer" style={{color: 'var(--cyan)'}}>github.com/or4cl3-ai-1</a></p>
             </FadeIn>
           </div>
         </section>
